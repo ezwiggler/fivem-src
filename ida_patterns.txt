@@ -1,0 +1,84 @@
+explose_vehicule
+48 8B 41 ? 83 78 ? ? 8B 08 0F 95 C2 83 78 ? ? 41 0F 95 C0 E9 ? ? ? ? CC CC 48 8B 41 ? 83 78 ? ? 8B 08 0F 95 C2 E9 ? ? ? ? CC CC 40 53
+
+s_OrigAccurate
+48 8B C4 48 89 58 ? 48 89 68 ? 48 89 70 ? 48 89 78 ? 41 56 48 83 EC 70 0F 29 70 ? 48 8B F1
+
+add_weapon
+48 89 5c 24 ? 48 89 6c 24 ? 48 89 74 24 ? 57 48 83 ec ? 41 8b f0 8b fa 48 8b d9 e8
+
+scanproot (ped pool resolver step 1)
+4C 8B 25 ? ? ? ? 8B 29 33 F6 49 8B 04 24 33 DB 4C 8D 71 08 44 8B 78 08 45 85 FF 0F 8E ? ? ? ? 4D 8B 0C 24 41 3B 59 08 7D 29 49 8B 51 30 44 8B C3 8B CB 49 C1 E8 05 83 E1 1F 44 8B D3 42 8B 04 82
+
+scanprooot (ped pool resolver step 2)
+4C 8B 05 ?? ?? ?? ?? 0F 29 78 D8
+
+dwThreadCollectionPtr (thread collection string)
+63 6F 6D 6D 6F 6E 3A 2F 64 61 74 61 2F 73 63 72 69 70 74 4D 65 74 61 64 61 74 61
+
+activeThreadTlsOffset
+48 8B 04 D0 4A 8B 14 00 48 8B 01 F3 44 0F 2C 42 20
+
+tickFunc
+80 B9 ? 01 00 00 00 8B FA 48 8B D9 74 05
+
+request_model
+48 89 5C 22 ? 48 89 7C 24 ? 55 48 8B EC 48 83 EC 50 8B 45
+
+set_model_no_longer_needed
+40 53 48 83 EC 30 48 8D 54 24 ? 8B D9
+
+has_model_loaded
+48 89 7C 24 ? 55 48 8B EC 48 83 EC 20 8B 45 ? BF FF FF 00 00
+
+is_model_in_cd_image
+48 89 7C 24 ? 55 48 8B EC 48 83 EC 20 8B 45 ? BF FF FF 00 00
+
+create_vehicle
+48 89 5C 24 ? 55 56 57 41 54 41 55 41 56 41 57 48 8B EC 48 83 EC 50 F3 0F 10 02
+
+pointer_to_handle
+48 89 5C 24 ? 48 89 74 24 ? 57 48 83 EC 20 8B 15 ? ? ? ? 48 8B F9 48 83 C1 10 33 DB
+
+repair_vehicle
+40 53 48 83 EC 20 E8 ? ? ? ? 48 8B D8 48 85 C0 74 ? 4C 8B 10
+
+set_plate
+40 53 48 81 EC 20 48 8B DA E8 ? ? ? ? 48 85 C0 74 ? 48 8B 48 ? 48 8B D3
+
+Set_forward_speed
+48 83 EC 38 0F 29 74 24 ? 0F 28 F1 E8 ? ? ? ? 48 85 C0 74 ? F6 40
+
+SetEntityCoordsNoOffset
+48 8B C4 48 89 58 08 48 89 68 10 48 89 70 18 57 41 54 41 55 41 56 41 57 48 81 EC 90 00 00 00 8B
+
+set_ped_random_component
+48 89 5C 24 ? 57 48 83 EC 40 8B FA E8 ? ? ? ? 48 8B D8
+
+set_ped_random_props
+40 53 48 83 EC 60 E8 ? ? ? ? 48 8B D8 48 85 C0 74 ? 83 64 24
+
+set_vehicle_mod_kit
+34 53 48 83 EC ? 8B DA E8 ? ? ? ? 48 85 C0 74 ? 48 8B 50
+
+TOGGLE_VEHICLE_MOD
+48 89 5C 24 ? 57 48 83 EC ? 41 8A F8 8B DA 83 FA
+
+GET_NUM_VEHICLE_MODS
+40 53 48 83 34 ? 8B DA 83 FA ? 7E ? 8D 42 ? 83 F8 ? 77 ? 83 C3 ? EB ? 83 EB ? E8 ? ? ? ? 48 85 C0 74 ? 83 FB ? 77 ? 48 BA ? ? ? ? ? ? ? ? 48 0F A3 DA 73 ? 48 8B 48 ? 4C 8B C0
+
+SET_VEHICLE_MOD
+48 89 5C 24 ? 48 89 6C 24 ? 56 57 41 56 48 83 EC ? 41 8A E9
+
+s_pSwapChain (dxgi swapchain)
+48 8B 0D ? ? ? ? 48 8B 01 44 8D 43 01 33 D2 FF 50 40 8B C8
+
+TerminateResource / StartResource (citizen-resources-core.dll)
+48 83 EC ? C7 81
+
+ResourceScanAddress (resource list head, citizen-resources-core.dll)
+48 8B 05 ? ? ? ? 48 8D 14 F0
+
+FindHandleBulletAddress (HandleBullet signature)
+F3 41 0F 10 19 F3 41 0F 10 41 04 F3 41 0F 10 51 08
+
